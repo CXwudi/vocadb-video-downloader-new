@@ -45,6 +45,9 @@ build/
 .vscode/
 **/.dccache
 
+### OpenIDEA ###
+.openidea/
+
 ### My Stuff ###
 vvd-downloader-old/logs
 vvd-taskproducer/20xx年V家新曲/
