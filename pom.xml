@@ -181,7 +181,7 @@
           <version>${kotlin.version}</version>
           <configuration>
             <!-- OpenIDEA needs an explicit jvmTarget to avoid a JVM target mismatch. -->
-            <jvmTarget>${java.version}</jvmTarget>
+            <jvmTarget>${kotlin.compiler.jvmTarget}</jvmTarget>
           <args>
             <arg>-Xjsr305=strict</arg>
             <arg>-Xemit-jvm-type-annotations</arg>
